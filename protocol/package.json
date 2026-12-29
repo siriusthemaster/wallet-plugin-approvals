@@ -1,0 +1,16 @@
+{
+  "name": "wallet-plugin-approvals",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test test-ts/*.test.ts",
+    "conformance": "node --experimental-strip-types src/conformance/run.ts",
+    "demo": "bash demo-plugin.sh"
+  },
+  "dependencies": {
+    "@noble/hashes": "1.8.0"
+  }
+}

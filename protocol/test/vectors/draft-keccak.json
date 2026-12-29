@@ -1,0 +1,23 @@
+{
+  "note": "Independent packed-keccak vectors. Not produced by the Solidity library.",
+  "secret": "0x1111111111111111111111111111111111111111111111111111111111111111",
+  "defaultPolicy": "0x2222222222222222222222222222222222222222222222222222222222222222",
+  "policyKey": "0x3e92e0db88d6afea9edc4eedf62fffa4d92bcdfc310dccbe943747fe8302e871",
+  "indices": {
+    "0": {
+      "index": 0,
+      "salt": "0x59a5b643735e132b874d80ed619eb63aabf593807d5ccdda04d6345b51cb92bb",
+      "senderPolicyHash": "0x8a5bbcfd29a621ad256fdbee7d85a94157d3bd98eb24a8a45ba8dd6e4ec65cbb"
+    },
+    "1": {
+      "index": 1,
+      "salt": "0x6fa22b19959930f2cb6478de591af7e274e40e63f6c7db67f443efa2f6765fc2",
+      "senderPolicyHash": "0x3c14076754758fc15c00705329eb869fad4beff2a375c0bb0169b7764cc18a4a"
+    },
+    "uint64Max": {
+      "index": 18446744073709551615,
+      "salt": "0xdcb29519596aae8aede6ea8ce854e38b9f4e177ff78ac6cb5eb0230e25b871c6",
+      "senderPolicyHash": "0x8a62f5883406219a3df9ccf149c6a9772e609fcf16c67e9b81a9155fb81bd83b"
+    }
+  }
+}
